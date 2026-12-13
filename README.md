@@ -227,3 +227,4 @@ AraBERT is taken, so four BERT models are left to cover: MARBERT, CAMeLBERT, mBE
 - **Dataset:** ArSAS, An Arabic Speech-Act and Sentiment Corpus of Tweets. AbdelRahim A. Elmadany, Hamdy Mubarak, Walid Magdy. LREC 2018. Loaded from the Hugging Face copy at [`Qanadil/ArSAS`](https://huggingface.co/datasets/Qanadil/ArSAS).
 - **AraBERT:** [`aubmindlab/bert-base-arabertv02`](https://huggingface.co/aubmindlab/bert-base-arabertv02), AUB MindLab.
 - **Baseline:** scikit-learn, TF-IDF vectorizer with Logistic Regression.
+https://drive.google.com/drive/folders/1SM-mVKg3tf9Pl_okWK6HmVwe5JRT7QOJ?usp=sharing
