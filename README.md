@@ -1,6 +1,6 @@
-<div align="center">
 
-# 🧠 Arabic Sentiment Analysis
+### AraBERT
+
 
 **One Arabic tweet in, one of three labels out: Positive, Neutral or Negative. A TF-IDF and Logistic Regression baseline sets the floor, then five BERT-family models are trained and compared on the same split, with the final comparison planned on the shared test file.**
 
@@ -227,4 +227,23 @@ AraBERT is taken, so four BERT models are left to cover: MARBERT, CAMeLBERT, mBE
 - **Dataset:** ArSAS, An Arabic Speech-Act and Sentiment Corpus of Tweets. AbdelRahim A. Elmadany, Hamdy Mubarak, Walid Magdy. LREC 2018. Loaded from the Hugging Face copy at [`Qanadil/ArSAS`](https://huggingface.co/datasets/Qanadil/ArSAS).
 - **AraBERT:** [`aubmindlab/bert-base-arabertv02`](https://huggingface.co/aubmindlab/bert-base-arabertv02), AUB MindLab.
 - **Baseline:** scikit-learn, TF-IDF vectorizer with Logistic Regression.
-https://drive.google.com/drive/folders/1_mOZLj2bllQ0vJp9F2MDzffHssOeIP0S?usp=sharing
+
+## CAMeLBERT 3-Class Sentiment Analysis
+
+- **Model:** `CAMeL-Lab/bert-base-arabic-camelbert-mix`
+- **Task:** Arabic Sentiment Analysis
+- **Classes:** Negative, Neutral, Positive
+- **Maximum Sequence Length:** 128
+- **Test Samples:** 1,842
+- **Model Files:** Available on Google Drive.
+
+[Download CAMeLBERT Model](https://drive.google.com/drive/folders/1_mOZLj2bllQ0vJp9F2MDzffHssOeIP0S?usp=sharing)
+
+### Final Test Results
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 84.42% |
+| Macro Precision | 83.63% |
+| Macro Recall | 83.68% |
+| Macro F1-score | 83.59% |
