@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+models/arabert/
+models/*_checkpoints/
+*.safetensors
+*.bin
