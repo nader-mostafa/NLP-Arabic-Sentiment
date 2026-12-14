@@ -15,4 +15,5 @@ Classes: Negative, Neutral, Positive
 Maximum Sequence Length: 128
 Test Samples: 1,842
 Model Files: Available on Google Drive.
-Download CAMeLBERT Model
+
+https://drive.google.com/drive/folders/1_mOZLj2bllQ0vJp9F2MDzffHssOeIP0S
