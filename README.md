@@ -203,7 +203,7 @@ Six members, one branch each. Every member commits from their own GitHub account
 | Nader Mostafa | `member/nader` | AraBERT (`02`), with the data and baseline notebook (`01`) |
 | Youssef Ibrahim | `member/youssef-ibrahim` | to be agreed |
 | Yousef Ehab | `member/yousef-ehab` | to be agreed |
-| Naja Mahmoud | `member/naja-mahmoud` | to be agreed |
+| Naja Mahmoud | `member/naja-mahmoud` | mBERT (`05`) |
 | Mohamed Abdallah | `member/mohamed-abdallah` | to be agreed |
 | Hana Hamam | `member/hana-hamam` | to be agreed |
 
