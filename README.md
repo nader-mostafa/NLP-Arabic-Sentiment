@@ -98,7 +98,7 @@ Every number in the table below comes from `data/validation.csv`, the 1,831 rows
 | MARBERT | `UBC-NLP/MARBERT` | pending | pending | `03_marbert.ipynb` |
 | CAMeLBERT Mix | `CAMeL-Lab/bert-base-arabic-camelbert-mix` | pending | pending | `04_camelbert.ipynb` |
 | mBERT | `bert-base-multilingual-cased` | pending | pending | `05_mbert.ipynb` |
-| XLM-R | `xlm-roberta-base` | 0.817 | 0.804 | `06_xlmr.ipynb` |
+| XLM-R | `xlm-roberta-base` | 0.817 | 0.804 | `xlmr_arsas.ipynb` |
 
 The three pending rows are the plan the team agreed on. Each member's notebook is the source of truth for the checkpoint it actually uses, and its row is filled in with the numbers when that notebook is merged.
 
