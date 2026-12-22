@@ -130,7 +130,7 @@ AraBERT leads MARBERT by 0.65 percentage points in test macro F1. The largest im
 |---|---|
 | Nader Mostafa | Prepared the shared data splits, trained the TF-IDF baseline, and fine-tuned and evaluated AraBERT. |
 | Youssef Ibrahim | Fine-tuned MARBERT, compared learning rates, and evaluated the selected checkpoint. |
-| Hana Hamam | Fine-tuned CAMeLBERT-Mix and produced validation and test reports and confusion matrices. |
+| Hana Hamam | Fine-tuned CAMeLBERT and produced validation and test reports and confusion matrices. |
 | Naja Mahmoud | Fine-tuned mBERT, compared checkpoints, and documented its performance against the baseline. |
 | Mohamed Abdallah | Fine-tuned XLM-RoBERTa, evaluated it on the validation and test sets, and measured model size and inference time. |
 
@@ -149,7 +149,7 @@ AraBERT leads MARBERT by 0.65 percentage points in test macro F1. The largest im
 * Model: CAMeL-Lab/bert-base-arabic-camelbert-mix
 * Classes: Negative, Neutral, Positive
 * Model Size: 416.1 MB
-- Download: [Google Drive](https://drive.google.com/drive/folders/1_mOZLj2bllQ0vJp9F2MDzffHssOeIP0S?usp=sharing)
+* Download: [Google Drive](https://drive.google.com/drive/folders/1_mOZLj2bllQ0vJp9F2MDzffHssOeIP0S?usp=sharing)
 
 ### mBERT
 
