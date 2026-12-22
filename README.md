@@ -96,7 +96,7 @@ Table values are on a 0–1 scale; the graphs and text use percentages. Accuracy
 | TF-IDF + Logistic Regression | 0.7733 | 0.7529 | 0.7763 | 0.7608 |
 | mBERT | 0.7870 | 0.7715 | 0.7910 | 0.7789 |
 | XLM-RoBERTa | 0.8170 | 0.8037 | 0.8241 | 0.8129 |
-| CAMeLBERT-Mix | 0.8269 | 0.8123 | 0.8442 | 0.8359 |
+| CAMeLBERT| 0.8269 | 0.8123 | 0.8442 | 0.8359 |
 | MARBERT | 0.8362 | 0.8238 | 0.8545 | 0.8476 |
 | **AraBERT** | **0.8438** | **0.8330** | **0.8599** | **0.8541** |
 
