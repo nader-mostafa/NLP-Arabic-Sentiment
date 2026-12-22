@@ -24,6 +24,13 @@ Model Files: Available on Google Drive.
 * Classes: Negative, Neutral, Positive
 * Model Size: 681.3 MB
 * Download: [Google Drive](https://drive.google.com/file/d/1Gc0giR-WwIovpXyYtH6G2UroYrsAtv_k/view?usp=sharing)
+ةش
+### marbert
+* Model: UBC-NLP/MARBERT
+* Classes: Negative, Neutral, Positive
+* Model Size: 621.2
+* Download: [Google Drive](https://drive.google.com/drive/folders/1ZWQWNrOOh-Dip2T2nd3vZG_27jowV4l0)
+
 
 **Training:** 3 epochs, batch size 32, max length 128, learning rate 5e-5 (best of 2e-5, 3e-5 and 5e-5 on validation macro F1).
 
